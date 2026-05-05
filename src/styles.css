@@ -1,0 +1,105 @@
+/* You can add global styles to this file, and also import other style files */
+@import 'tailwindcss';
+
+body {
+  font-family: 'Tajawal', sans-serif;
+}
+
+@theme {
+  --color-orange-dark: #f97316;
+}
+
+@utility btn-primary {
+  @apply inline-flex items-center justify-center cursor-pointer;
+  @apply px-8 py-4 rounded-full text-white font-semibold;
+  @apply transition-all duration-300;
+  background: linear-gradient(135deg, var(--color-orange-dark), #ea580c);
+  @apply hover:opacity-90 hover:shadow-lg hover:-translate-y-0.5;
+}
+
+@utility btn-secondary {
+  cursor: pointer;
+  --tw-font-weight: var(--font-weight-semibold);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-white);
+  transition-property: all;
+  transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+  --tw-duration: 0.3s;
+  background-color: rgba(0, 0, 0, 0);
+  justify-content: center;
+  align-items: center;
+  transition-duration: 0.3s;
+  display: inline-flex;
+  padding-inline: calc(var(--spacing) * 8);
+  padding-block: calc(var(--spacing) * 4);
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgb(51, 51, 51);
+  border-image: initial;
+  border-radius: 3.40282e38px;
+}
+
+.btn-secondary:hover {
+  color: rgb(249, 115, 22);
+  background: rgba(249, 115, 22, 0.1);
+  border-color: rgb(249, 115, 22);
+}
+
+
+@utility glass-card {
+    border-radius: var(--radius-3xl);
+    -webkit-backdrop-filter: blur(20px);
+    background: #161616cc;
+    border: 1px solid #262626;
+}
+
+@utility gradient-text {
+    -webkit-text-fill-color: transparent;
+    background: linear-gradient(135deg, #f97316, #fbbf24);
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+
+@utility card {
+    border-radius: var(--radius-3xl);
+    transition-property: all;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+    --tw-duration: .5s;
+    background: #161616;
+    border: 1px solid #262626;
+    transition-duration: .5s;
+    overflow: hidden;
+}
+
+
+@utility active{
+  &.active{
+    @apply text-white bg-linear-to-r from-orange-500 to-orange-600;
+  }
+}
+
+
+
+
+@utility input-dark {
+    transition-property: all;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    --tw-duration: .3s;
+    --tw-outline-style: none;
+    outline-style: none;
+    transition-duration: 0.3s;
+    background: rgb(22, 22, 22);
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(38, 38, 38);
+    border-image: initial;
+    border-radius: 25px;
+    -webkit-border-radius: 25px;
+    -moz-border-radius: 25px;
+    -ms-border-radius: 25px;
+    -o-border-radius: 25px;
+    color: white;
+}
+
+

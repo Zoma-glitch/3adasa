@@ -1,0 +1,44 @@
+<section class="py-24 bg-[#0a0a0a] relative overflow-hidden">
+  <div
+    class="absolute top-0 right-0 w-1/3 h-full bg-linear-to-l from-orange-500/5 to-transparent"
+  ></div>
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-4">
+      <div>
+        <span class="section-label mb-4"
+          ><span class="relative flex h-2 w-2 ml-2"
+            ><span
+              class="animate-ping absolute inline-flex h-full w-full rounded-full bg-orange-500 opacity-75"
+            ></span
+            ><span class="relative inline-flex rounded-full h-2 w-2 bg-orange-500"></span></span
+          >مميز</span
+        >
+        <h2 class="section-title text-white">مقالات مختارة</h2>
+        <p class="section-subtitle max-w-lg">محتوى منتقى لبدء رحلة تعلمك</p>
+      </div>
+      <a
+        class="group inline-flex items-center gap-2 px-5 py-2.5 bg-linear-to-rrom-orange-500 to-orange-600 text-white rounded-xl font-medium transition-all duration-300 hover:-translate-y-0.5"
+        href="/blog"
+        data-discover="true"
+        >عرض الكل<svg
+          class="w-4 h-4 group-hover:-translate-x-1 transition-transform rotate-180"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M9 5l7 7-7 7"
+          ></path></svg
+      ></a>
+    </div>
+    <div class="space-y-8">
+
+      @for (post of posts.slice(0, 3) ; track post.id) {
+        <app-home-article [post]="post"></app-home-article>
+      }
+    </div>
+  </div>
+</section>
